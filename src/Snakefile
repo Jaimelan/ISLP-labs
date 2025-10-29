@@ -1,0 +1,5 @@
+"""Snakemake entrypoint for project cb-introduction-to-statistical-learning-python-mrna."""
+
+
+rule all:
+    input: []
